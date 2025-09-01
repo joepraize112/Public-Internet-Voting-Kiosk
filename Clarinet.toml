@@ -9,6 +9,16 @@ requirements = []
 path = 'contracts/Electnode.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.VoteDelegation]
+path = 'contracts/VoteDelegation.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.VoteAnalytics]
+path = 'contracts/VoteAnalytics.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
